@@ -1,6 +1,5 @@
-/*vaghela nilesh
-it 103*/ 
-#include <stdio.h>
+
+/*DDU IT F2 103 VAGHELANILESH.M*/ #include <stdio.h>
 
 int main() {
     int total_days, years, months, days, rem;
