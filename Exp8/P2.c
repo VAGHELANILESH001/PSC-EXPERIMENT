@@ -1,4 +1,4 @@
-#include <stdio.h>
+/*DDU IT F2 103 VAGHELANILESH.M*/ #include <stdio.h>
 
 int digitSum(int n) {
     if (n < 0) {
