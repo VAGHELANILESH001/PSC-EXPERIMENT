@@ -1,4 +1,4 @@
-#include <stdio.h>
+/*DDU IT F2 103 VAGHELANILESH.M*/ #include <stdio.h>
 
 #define NUM_PERSONS 10
 #define CURRENT_YEAR 2026
