@@ -1,4 +1,4 @@
-#include <stdio.h>
+/*DDU IT F2 103 VAGHELANILESH.M*/ #include <stdio.h>
 
 double power(double x, int y) {
     if (y == 0) {
