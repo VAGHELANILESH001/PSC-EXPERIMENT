@@ -1,4 +1,4 @@
-#include <stdio.h>
+/*DDU IT F2 103 VAGHELANILESH.M*/ #include <stdio.h>
 
 void calculateAndDisplayAmount(double p, double r, int n) {
     double total_amount = p;
