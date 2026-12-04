@@ -1,4 +1,4 @@
-#include <stdio.h>
+/*DDU IT F2 103 VAGHELANILESH.M*/ #include <stdio.h>
 
 void mystrcat(char *s, const char *t, int maxLenS) {
     int count = 0;
