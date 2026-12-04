@@ -1,4 +1,4 @@
-#include <stdio.h>
+/*DDU IT F2 103 VAGHELANILESH.M*/ #include <stdio.h>
 
 int main() {
     char s1[100], s2[100];
