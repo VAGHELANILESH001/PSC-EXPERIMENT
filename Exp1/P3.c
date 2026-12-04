@@ -1,5 +1,5 @@
-vaghela nilesh
-it 103
+/*vaghela nilesh
+it 103*/ 
 #include <stdio.h>
 
 int main() {
